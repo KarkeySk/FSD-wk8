@@ -1,0 +1,102 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Body Themes ===== */
+body.light {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+body.dark {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+/* ===== Center Card ===== */
+.container {
+    width: 100%;
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Dark mode card */
+body.dark .container {
+    background-color: #1e1e1e;
+}
+
+/* ===== Headings ===== */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===== Form Elements ===== */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 18px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+body.dark input,
+body.dark select {
+    background-color: #2c2c2c;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Logout button */
+.logout-btn {
+    background-color: #dc2626;
+}
+
+.logout-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* ===== Links ===== */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #2563eb;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Dashboard ===== */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
